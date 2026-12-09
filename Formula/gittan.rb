@@ -31,5 +31,6 @@ class Gittan < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/gittan -V")
+    assert_match "--no-open", shell_output("#{bin}/gittan serve --help")
   end
 end
