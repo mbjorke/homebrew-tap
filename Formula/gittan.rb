@@ -1,5 +1,5 @@
-# Homebrew formula for Gittan. Copy to the tap repo (mbjorke/homebrew-tap,
-# Formula/gittan.rb) so people can run:  brew install mbjorke/tap/gittan
+# Homebrew formula for Gittan. Source of truth: mbjorke/timelog-extract
+# packaging/homebrew/gittan.rb. Install: brew install mbjorke/tap/gittan
 #
 # Update for a new PyPI release:  python scripts/homebrew_formula.py <version>
 # Checked on macOS by .github/workflows/homebrew.yml.
